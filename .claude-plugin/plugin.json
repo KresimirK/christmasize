@@ -1,0 +1,7 @@
+{
+  "name": "christmasize",
+  "description": "Adds Christmas mode to a desktop web app: real 3D snow that piles up on the interface, a garland with lights, ornaments to play with, frost on dialogs and a blizzard that blows the page apart.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["christmas", "snow", "seasonal", "threejs", "web-app", "easter-egg"]
+}
