@@ -6,5 +6,6 @@
   },
   "repository": "https://github.com/KresimirK/christmasize",
   "license": "MIT",
-  "keywords": ["christmas", "snow", "seasonal", "threejs", "web-app", "easter-egg"]
+  "keywords": ["christmas", "snow", "seasonal", "threejs", "web-app", "easter-egg"],
+  "icon": "./.claude-plugin/icon.png"
 }
