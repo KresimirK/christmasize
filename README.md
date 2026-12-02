@@ -56,16 +56,30 @@ The only package it adds to your app is [`three`](https://threejs.org) (and
 
 ## Install
 
+### Any agent, in one line
+
+```bash
+npx skills@latest add KresimirK/christmasize -g
+```
+
+This uses the open [`skills`](https://skills.sh) installer (it needs Node.js 22.20 or
+later). It asks which agents to install to, such as Claude Code, OpenAI Codex or Cursor.
+`-g` installs it for your user rather than one project, which is usually better (see the
+note on linters below). Then type `/christmasize` in Claude Code, or `$christmasize` in
+Codex, in your app's repository. Get updates later with `npx skills update`.
+
 ### Claude Code
 
-As a plugin (keeps itself up to date):
+As a plugin:
 
 ```text
 /plugin marketplace add KresimirK/christmasize
 /plugin install christmasize@christmasize
 ```
 
-Then type `/christmasize:christmasize` in your app's repository.
+Then type `/christmasize:christmasize` in your app's repository. To get updates, turn on
+auto-update for the `christmasize` marketplace under `/plugin` → **Marketplaces**, or
+run `claude plugin update christmasize@christmasize` in a terminal.
 
 Or as a plain skill, by copying one folder:
 
