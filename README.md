@@ -1,4 +1,4 @@
-![Christmasize: Christmas mode for your web app. 3D snow that piles up on your interface, a garland with lights, ornaments, frost and a blizzard.](.github/banner.jpg)
+![Christmasize: Christmas mode for your web app. A web app with snow piled on its input box and buttons, a pine garland with hanging ornaments along the top and snow falling over the page.](.github/banner.jpg)
 
 # Christmasize
 
