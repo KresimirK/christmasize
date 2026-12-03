@@ -4,7 +4,7 @@ description: Adds "Christmas mode" to a desktop web app - real 3D snow that fall
 license: MIT
 compatibility: A web app with a JavaScript bundler that handles ES modules and TypeScript (Vite, Next.js, webpack and similar), shown in a desktop browser with WebGL. The only package it adds to the app is three (plus @types/three in a TypeScript app).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Christmasize
