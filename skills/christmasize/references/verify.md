@@ -69,7 +69,7 @@ Checklist:
 | 5 | Click through the app normally | Everything works; the canvas takes no clicks |
 | 6 | Open the snowflake panel | It matches the app's other popovers; flakes pass behind it, not over it |
 | 7 | Switch between None, Light and Heavy; switch Piling off and on | The fall changes; with Piling off the piles blow away |
-| 8 | Switch Garland off and on; switch Lights on | The garland is lifted away and drops back in, slack, then pulled level; the lights drop in the same way and their bulbs come on once they have landed, then blink, chase and fade in turn, and the glow under them follows |
+| 8 | Switch Garland off and on; switch Lights on | The garland is lifted away and drops back in, slack, then pulled level; the lights drop in the same way and their bulbs come on once they have landed, then blink, chase and fade in turn, and the glow under them follows. In dark mode the glow is soft pools of the bulbs' colours that fade into the page with no visible edge, band or stripe, and menus and dialogs near the top are not tinted |
 | 9 | Switch Ornaments off, then on | The hanging ornaments leave, then come back (with `floorOrnaments` on, the floor ones too) |
 | 10 | "Clear all"; then move the mouse fast across a pile | Piles blow away |
 | 11 | Switch the app's theme | Snow, piles and ice change with it; the picker follows if no level was chosen |

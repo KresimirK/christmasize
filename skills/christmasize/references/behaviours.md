@@ -116,6 +116,15 @@ the feel of the effects and normally stay as they are.
   glow they throw down the page follows them patch by patch, in each bulb's own colour,
   so it blinks and chases with them. The lights do not need the garland: without it they
   hang on their bare wire.
+- On a dark page the glow is drawn differently, because there the eye sees the faintest
+  light and any outline it has. It is a layer of its own (`darkGlow.ts`) over the app that
+  brightens what is behind it (screen blending), in wide pools, each in one of the bulbs'
+  colours in turn, dimming and brightening with the bulbs above it. Each pool fades from the
+  top edge to exactly nothing, in its own colour all the way, and neighbours overlap, so
+  there is no edge, band or stripe to see. Do not draw it on the scene's canvas: that is a
+  see-through layer, and light with no coverage of its own breaks what is drawn over it
+  (rings round the bulbs, tinted snowflakes). Do not blur the bulbs' colours together either:
+  they alternate every 40px, and blurred together they turn brown.
 - A few ornaments hang from it on gold thread and swing when the cursor passes. They
   come and go with the Ornaments switch (with the floor ornaments too, when those are
   on). Like the lights, they do not depend on the garland: switching the garland off
@@ -136,6 +145,9 @@ the feel of the effects and normally stay as they are.
 | How long each lights programme runs | `PROGRAMME_SECONDS` | 7 s |
 | The lights programmes, in order | `treeLights()` | alternate, chase, fade, twinkle, fill, pairs |
 | How many patches the glow is split into across the window | `BULB_MAP` | 256 |
+| How far apart the glow's pools are on a dark page | `darkGlow.ts` `POOL` | 260 px |
+| How far down a dark page the glow reaches | `darkGlow.ts` `REACH` | 300 px |
+| How strong a pool is at its brightest on a dark page | `darkGlow.ts` `STRENGTH` | 0.62 |
 | Which ornaments hang, in order | `HANG_KINDS` | bauble, star, bauble, cane, bauble, bell |
 | Where the hanging ornaments go | `layout()` `for (let place = width * 0.82; place > 240; place -= width * 0.095)` | every 9.5% of the width, from 82% leftwards, none in the first 240 px |
 | Hooks the light string sags between | `Math.max(2, Math.round(width / 190))` | one every 190 px |

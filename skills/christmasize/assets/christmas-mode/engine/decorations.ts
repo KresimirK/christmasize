@@ -14,6 +14,7 @@ import * as THREE from 'three';
 
 import { christmasPalette } from '../config';
 import { LIFT_GLSL, liftUniforms } from './lift';
+import { DarkGlow } from './darkGlow';
 import { glowTexture, OrnamentKit, type OrnamentKind } from './models';
 import { shaderColour } from './snow';
 import { uniform } from './uniform';
@@ -253,6 +254,8 @@ export class Decorations {
   private litLevel = 0;
   private kit: OrnamentKit;
   private glowMap = glowTexture();
+  /** The bulbs' light on a dark page (the wash is for a white page). */
+  private darkGlow = new DarkGlow();
   /** The light the bulbs throw on the page, across its width: filled in every frame. */
   private bulbLight = new Uint8Array(BULB_MAP * 4);
   private bulbMap = new THREE.DataTexture(this.bulbLight, BULB_MAP, 1, THREE.RGBAFormat);
@@ -361,6 +364,7 @@ export class Decorations {
     this.width = width;
     this.height = height;
     this.built = false;
+    this.darkGlow.layout(width);
   }
 
   /**
@@ -383,6 +387,9 @@ export class Decorations {
     wash.blending = theme === 'dark' ? THREE.AdditiveBlending : THREE.NormalBlending;
     uniform(wash.uniforms, 'uStrength').value = theme === 'dark' ? 0.36 : 0.2;
     wash.needsUpdate = true;
+    // On a dark page the wash shows its outline however it fades; a layer of its own does not.
+    this.wash.visible = theme !== 'dark';
+    this.darkGlow.setShown(theme === 'dark');
   }
 
   /** `instant`: already in place, with no entrance (the page was reloaded with them on). */
@@ -775,6 +782,9 @@ export class Decorations {
       glow.opacity = (this.theme === 'dark' ? 0.5 : 0.34) * level;
     }
 
+    // On a dark page: the pools of light under the bulbs along the top.
+    this.darkGlow.update(this.lights.visible ? this.bulbs.filter(bulb => bulb.y < 80) : []);
+
     // The glow on the page, patch by patch across the window: the colour and brightness of the
     // bulbs above each patch, as they are this moment.
     if (this.lights.visible && this.width > 0) {
@@ -858,6 +868,7 @@ export class Decorations {
 
   dispose() {
     this.clear();
+    this.darkGlow.dispose();
     this.bulbMap.dispose();
     this.kit.dispose();
     this.glowMap.dispose();

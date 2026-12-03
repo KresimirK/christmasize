@@ -24,6 +24,12 @@ export interface ChristmasConfig {
    * highest overlay level: a number, or a CSS value such as `var(--z-overlay)`.
    */
   zIndex: number | string;
+  /**
+   * Where the lights' glow sits on a dark page: a layer over the app that brightens it. Put it
+   * above the app's sticky headers and below its menus, popovers and dialogs, which then cover
+   * it. A number, or a CSS value such as `var(--z-sticky)`.
+   */
+  glowZIndex: number | string;
   /** The localStorage key the settings are remembered under. */
   storageKey: string;
   /**
@@ -91,6 +97,7 @@ export interface ChristmasConfig {
 export const christmasConfig: ChristmasConfig = {
   appRootSelector: '#root',
   zIndex: 9999,
+  glowZIndex: 40,
   storageKey: 'christmas-mode',
   liftedSelector:
     '[role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], dialog[open]',

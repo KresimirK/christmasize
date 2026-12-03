@@ -17,7 +17,7 @@ down. Do not ask the user for anything you can read from the repository.
 | Design rules | Design docs, token docs, lint rules that ban raw colours or arbitrary values | What the interface code may contain |
 | Theme | A theme provider or hook, `class="dark"` or `data-theme` on `<html>` or `<body>`, `prefers-color-scheme` in CSS, or a single fixed theme | `getTheme` in `config.ts` |
 | App root element | `index.html` (`<div id="root">`, `<div id="app">`), `document.getElementById(...)` in the entry file, the framework default (`#__next`, `#__nuxt`, `body > div`) | `appRootSelector` |
-| Overlay level | The z-index scale (tokens, Tailwind theme, a `z-index` file), the z-index of dialogs and toasts | `zIndex` |
+| Overlay level | The z-index scale (tokens, Tailwind theme, a `z-index` file), the z-index of dialogs and toasts, and of sticky headers and menus | `zIndex`, `glowZIndex` |
 | Root layout | The component rendered on every signed-in page: `App.tsx`, `MainLayout`, `app/layout.tsx`, `routes/+layout.svelte`, `App.vue` | Where the mount goes |
 | Top bar | The header component with the global icon buttons | Where the button goes |
 | Feature folders | `src/features/*`, `src/modules/*`, `app/*`, or flat `src/` | The folder's location and name style |
