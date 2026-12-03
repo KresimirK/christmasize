@@ -1,3 +1,5 @@
+![Christmasize: Christmas mode for your web app. 3D snow that piles up on your interface, a garland with lights, ornaments, frost and a blizzard.](.github/banner.jpg)
+
 # Christmasize
 
 An agent skill that adds Christmas mode to your desktop web app. Install it, type
