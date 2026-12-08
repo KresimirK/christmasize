@@ -10,6 +10,21 @@ interface out of your own components, mounts it and checks that it works.
 The effects are real 3D, drawn with three.js on one transparent canvas over your app.
 Your app keeps working exactly as before underneath it.
 
+<br>
+
+> [!TIP]
+> **Hey vibecoders, listen up!** You don't need to do any of what's written below. Just
+> paste this link into Claude Code or Codex:
+>
+> ```text
+> https://github.com/KresimirK/christmasize
+> ```
+>
+> Then say: **"I want to implement this. Figure it out."** Claude Code or Codex will figure it
+> out. 😉
+
+<br>
+
 ## What your users get
 
 - **Snow that lands on your interface.** Flakes fall with depth of field and settle on
@@ -45,6 +60,8 @@ Your app keeps working exactly as before underneath it.
   Each person's own choice is remembered in their browser. Never on in automated tests,
   and never on by itself for people who ask their system for reduced motion.
 
+<br>
+
 ## Requirements
 
 - A web app with a JavaScript bundler that handles ES modules and TypeScript files
@@ -55,6 +72,8 @@ Your app keeps working exactly as before underneath it.
 
 The only package it adds to your app is [`three`](https://threejs.org) (and
 `@types/three` in a TypeScript app).
+
+<br>
 
 ## Install
 
@@ -118,6 +137,8 @@ The skill follows the open [Agent Skills](https://agentskills.io) format. Copy
 `skills/christmasize/` to wherever your agent loads skills from, or point the agent
 at `skills/christmasize/SKILL.md` and ask it to follow it.
 
+<br>
+
 ## Use
 
 Open your app's repository in the agent and type the skill's name, or just ask:
@@ -142,6 +163,8 @@ The agent will:
 6. Tell you what it did and what it could not check.
 
 It does not commit or push anything unless you ask.
+
+<br>
 
 ## Options
 
@@ -180,6 +203,8 @@ an admin setting, or already stores user preferences, ask the agent to connect t
 Both use what your app already has. The skill's own files still make no requests. See
 [`references/integration.md`](skills/christmasize/references/integration.md).
 
+<br>
+
 ## Remove it
 
 Ask the agent to remove Christmas mode, or do it by hand:
@@ -190,6 +215,8 @@ Ask the agent to remove Christmas mode, or do it by hand:
 
 To uninstall the skill itself, delete the `christmasize` folder from your skills
 directory, or run `/plugin uninstall christmasize@christmasize` in Claude Code.
+
+<br>
 
 ## Tested on
 
@@ -209,6 +236,8 @@ All six built and passed their own type-checks, and showed the welcome, snow pil
 on the interface, the garland and its ornaments, the settings panel, frost on the app's own
 dialogs, light and dark themes, and the blizzard with its farewell.
 
+<br>
+
 ## Browser support
 
 Built for desktop browsers with a mouse or trackpad. It needs WebGL and uses standard
@@ -222,6 +251,8 @@ the effects simply do not start and the app is untouched.
 
 It is not designed for phones: there is no touch equivalent for sweeping and pushing,
 and the settings panel assumes a top bar.
+
+<br>
 
 ## Accessibility and reduced motion
 
@@ -239,6 +270,8 @@ and the settings panel assumes a top bar.
 
 This is decoration. Do not put anything a person needs behind it.
 
+<br>
+
 ## Performance
 
 - Nothing is loaded until the mode is on. The effects and three.js are a separate
@@ -249,6 +282,8 @@ This is decoration. Do not put anything a person needs behind it.
   icicles and flying pieces all have hard limits.
 - It uses the GPU continuously while on, like any animated scene. On older laptops
   the Heavy level and the blizzard are noticeable; Light and None are cheap.
+
+<br>
 
 ## Safety
 
@@ -264,7 +299,25 @@ This is decoration. Do not put anything a person needs behind it.
   manager under your repository's rules.
 - You can read all of it: `skills/christmasize/assets/` is the complete source.
 
+<br>
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE). three.js is also MIT licensed and is installed from npm,
 not bundled here.
+
+<br>
+
+## Disclaimer
+
+Christmasize is a free, open-source project, provided "as is", without warranty of any
+kind (see the [MIT licence](LICENSE)). It is applied by an AI agent that you run, in your
+own repository, so what ends up in your app is your decision. By using it, you
+acknowledge that:
+
+- You review, test and approve the changes the agent makes before you commit, deploy or
+  ship them.
+- You use the skill and the code it adds at your own risk. The author is not liable for
+  any damage, data loss, downtime or other problems that arise from using them.
+- Christmasize is an independent project. It is not affiliated with or endorsed by
+  Anthropic, OpenAI or any other company or product named here.
