@@ -1,0 +1,16 @@
+{
+  "name": "christmasize",
+  "owner": {
+    "name": "Kres"
+  },
+  "metadata": {
+    "description": "One skill: add Christmas mode to your web app."
+  },
+  "plugins": [
+    {
+      "name": "christmasize",
+      "source": "./",
+      "description": "Adds Christmas mode to a desktop web app: snow that piles up on the interface, a garland with lights, ornaments, frost and a blizzard."
+    }
+  ]
+}
